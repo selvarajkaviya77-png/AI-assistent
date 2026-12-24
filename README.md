@@ -34,6 +34,24 @@ The following screenshot shows the complete n8n AI Assistant workflow.
 
 ### Workflow Components
 
+
+## 📌 Project Overview
+
+RAG (Retrieval-Augmented Generation) is an AI-powered workflow built using n8n. It helps users get accurate and relevant answers by retrieving information from a vector store.
+
+The workflow uses an AI Agent, OpenAI Chat Model, Simple Memory, Simple Vector Store, and Google Embeddings to process questions and generate intelligent responses.
+
+### ✨ Features
+- AI-powered question answering.
+- Information retrieval using vector search.
+- Context-aware responses.
+- Conversation memory.
+- Google Embeddings integration.
+- Automated workflow using n8n.
+
+### 🎯 Objective
+To develop an intelligent AI assistant that retrieves relevant information and provides useful answers to users.
+
 1. **MCP Chat Trigger** – Receives user messages.
 2. **AI Agent** – Understands questions and generates responses.
 3. **OpenAI Chat Model** – Provides AI intelligence.
