@@ -58,3 +58,35 @@ To develop an intelligent AI assistant that retrieves relevant information and p
 4. **Simple Memory** – Maintains conversation context.
 5. **MCP Client** – Connects external tools through MCP.
 
+# Student Research Assistant Agent
+
+## Overview
+The Student Research Assistant Agent is an AI-powered chatbot designed to assist students with academic learning and research activities. It helps students find information, understand complex topics, generate project ideas, and prepare research content.
+
+## Workflow Components
+- **Student Chat:** Accepts questions and queries from students.
+- **AI Agent:** Understands user queries and manages the response process.
+- **OpenAI Chat Model:** Generates intelligent and relevant answers.
+- **Simple Memory:** Stores conversation context to support continuous interactions.
+- **HTTP Request:** Connects with external APIs to retrieve additional information.
+
+## Key Features
+- Answers academic questions.
+- Provides research topic suggestions.
+- Generates project ideas.
+- Summarizes research content.
+- Explains complex concepts.
+- Assists with academic report preparation.
+
+## Workflow
+Student Chat → AI Agent → OpenAI Chat Model + Simple Memory + HTTP Request → Response to Student
+
+## Expected Outcome
+A smart AI-based research assistant that saves students' time, supports academic activities, and makes learning and research easier.
+
+## Technologies Used
+- AI Agents
+- OpenAI Chat Model
+- Simple Memory
+- HTTP Request
+- API Integration
